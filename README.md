@@ -162,6 +162,28 @@ Repository: [https://github.com/NamineniBrahmani/multilingual-ocr](https://githu
 
 A formal citation and DOI can be added when a research publication or dataset publication becomes available.
 
-## 10. Acknowledgement
+## 10. License
+
+This dataset is licensed under the Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+You are free to:
+
+Share — copy and redistribute the dataset.
+
+Adapt — remix, transform, and build upon the dataset.
+
+Use the dataset for academic and commercial purposes.
+
+**Attribution is required.**
+
+When using this dataset, please credit:
+
+**Multilingual OCR Dataset for Six Indic Scripts**
+
+Repository: https://github.com/NamineniBrahmani/multilingual-ocr
+
+License: https://creativecommons.org/licenses/by/4.0/
+
+## 11. Acknowledgement
 
 This dataset was organized as part of an academic research project focused on multilingual Indic character recognition and Optical Character Recognition (OCR).
